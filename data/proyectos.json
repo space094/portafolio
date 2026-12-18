@@ -7,8 +7,14 @@
       "estado": "Funcional en taller",
       "problema": "Personas que entran por la salida de un portillón cerrado sin que nadie lo note.",
       "solucion": "Controlador con Arduino Nano que lee tres fotocélulas y el estado del portillón, distingue el sentido de paso y avisa con mensajes de voz y sirena. Los tiempos se ajustan en terreno desde un menú por puerto serie, sin recompilar.",
-      "tecnologias": ["Arduino Nano", "C++", "DFPlayer Mini", "EEPROM", "Pruebas automatizadas en C++"],
-      "repo": "",
+      "tecnologias": [
+        "Arduino Nano",
+        "C++",
+        "DFPlayer Mini",
+        "EEPROM",
+        "Pruebas automatizadas en C++"
+      ],
+      "repo": "https://github.com/space094/alarma-voz-portillon",
       "decisiones": [
         "Leer la señal de estado con un módulo de relé alimentado desde la propia tarjeta del portillón, para lograr aislamiento real.",
         "Conectar el GND del Nano directo al negativo de la fuente: sin esa unión fallaban a la vez el pulsador, el audio y el relé.",
@@ -24,8 +30,14 @@
       "estado": "Diseño listo, en cotización",
       "problema": "El montaje con cables sueltos era lento de replicar y difícil de revisar.",
       "solucion": "PCB de una cara, fabricable en casa por transferencia, donde los módulos se atornillan y todas las conexiones de campo quedan en bornes al borde de la placa.",
-      "tecnologias": ["PCB simple faz", "Gerber", "LM2596", "PC817", "Bornes 5,08 mm"],
-      "repo": "",
+      "tecnologias": [
+        "PCB simple faz",
+        "Gerber",
+        "LM2596",
+        "PC817",
+        "Bornes 5,08 mm"
+      ],
+      "repo": "https://github.com/space094/alarma-voz-portillon/tree/main/hardware/gerber",
       "decisiones": [
         "Módulos atornillados en vez de componentes discretos, igual que el reemplazo por módulos que se hace en terreno.",
         "Bornes en los bordes para cablear sin abrir la placa (plug and play).",
@@ -39,7 +51,13 @@
       "estado": "Funcional",
       "problema": "Para ver una falla había que estar mirando el monitor serie en el momento justo.",
       "solucion": "Servicio en Raspberry Pi que mantiene abierto el puerto serie, guarda cada evento con hora real y lo publica por MQTT.",
-      "tecnologias": ["Python", "pyserial", "MQTT (Mosquitto)", "systemd", "Raspberry Pi"],
+      "tecnologias": [
+        "Python",
+        "pyserial",
+        "MQTT (Mosquitto)",
+        "systemd",
+        "Raspberry Pi"
+      ],
       "repo": "",
       "decisiones": [
         "Puerto serie abierto en forma permanente, porque cada apertura reinicia el Nano.",
@@ -53,7 +71,12 @@
       "estado": "Funcional",
       "problema": "Pasar cada ticket de servicio al formato oficial de orden de trabajo era manual y propenso a errores.",
       "solucion": "Web app en Google Apps Script: se pega el texto del ticket, se extraen los campos, se completan los datos del local, se numera la orden del día, se calculan las horas de mano de obra y se exporta a PDF.",
-      "tecnologias": ["Google Apps Script", "HTML", "Google Sheets", "Expresiones regulares"],
+      "tecnologias": [
+        "Google Apps Script",
+        "HTML",
+        "Google Sheets",
+        "Expresiones regulares"
+      ],
       "repo": "",
       "decisiones": [
         "Web app independiente en vez de formulario con disparador: menos piezas que mantener.",
@@ -69,8 +92,15 @@
       "estado": "Funcional",
       "problema": "Conectarse al equipo en terreno dependía de la red disponible en cada lugar.",
       "solucion": "La Pi crea su propio punto de acceso fijo y usa otra red (Wi-Fi del lugar, celular o módem LTE) como salida a internet, con un panel de terminal para cambiar de enlace.",
-      "tecnologias": ["Bash", "hostapd", "dnsmasq", "iptables", "NetworkManager", "whiptail"],
-      "repo": "",
+      "tecnologias": [
+        "Bash",
+        "hostapd",
+        "dnsmasq",
+        "iptables",
+        "NetworkManager",
+        "whiptail"
+      ],
+      "repo": "https://github.com/space094/cyberdeck-pi",
       "decisiones": [
         "Punto de acceso virtual fijo y enlace de salida intercambiable, sobre una sola radio Wi-Fi.",
         "Sincronizar el canal del punto de acceso con el enlace en cada cambio: una sola radio no puede usar dos canales a la vez."
@@ -83,8 +113,15 @@
       "estado": "Funcional",
       "problema": "Hacía falta internet y GPS en terreno sin depender del teléfono.",
       "solucion": "Firmware para un ESP32 con módem SIM7600 que funciona como router LTE, entrega GPS y estado por una API web con panel propio y se actualiza por Wi-Fi.",
-      "tecnologias": ["ESP32", "Arduino", "Comandos AT", "LTE", "GPS", "OTA"],
-      "repo": "",
+      "tecnologias": [
+        "ESP32",
+        "Arduino",
+        "Comandos AT",
+        "LTE",
+        "GPS",
+        "OTA"
+      ],
+      "repo": "https://github.com/space094/cyberdeck-lte-gateway",
       "decisiones": [
         "Conexión con comandos AT directos, porque la librería informaba falsos negativos.",
         "Prueba de internet con una conexión TCP en vez de ping, que la red del operador bloquea."
@@ -97,8 +134,13 @@
       "estado": "Probado",
       "problema": "Los datos del gateway se perdían al reiniciar y no quedaba historial.",
       "solucion": "Flujo de Node-RED que consulta el gateway, guarda el historial en archivo, publica por MQTT y grafica señal, batería y satélites.",
-      "tecnologias": ["Node-RED", "MQTT", "JSONL", "JavaScript"],
-      "repo": "",
+      "tecnologias": [
+        "Node-RED",
+        "MQTT",
+        "JSONL",
+        "JavaScript"
+      ],
+      "repo": "https://github.com/space094/cyberdeck-lte-gateway/tree/main/node-red",
       "decisiones": [
         "Historial en un archivo de líneas JSON, para que sobreviva a los reinicios de Node-RED.",
         "Último estado publicado con retención en MQTT, para que un cliente nuevo lo vea al conectarse."
