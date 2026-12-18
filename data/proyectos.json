@@ -58,7 +58,7 @@
         "systemd",
         "Raspberry Pi"
       ],
-      "repo": "",
+      "repo": "https://github.com/space094/alarma-voz-portillon/tree/main/monitor",
       "decisiones": [
         "Puerto serie abierto en forma permanente, porque cada apertura reinicia el Nano.",
         "Hora real en cada registro, tomada de la Pi y no del microcontrolador."
