@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portafolio Nicolás López</title>
+<meta name="claude:search" content="Sitio de portafolio personal en modo oscuro, de estilo técnico e industrial. Presenta proyectos de firmware, placas electrónicas, scripts para Linux y web apps, con tarjetas que se filtran por categoría, una página de detalle por proyecto con las decisiones de diseño y enlaces a sus repositorios. Incluye una ilustración de un portillón con su fotocélula y una sección sobre el método de trabajo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="Principal">
+  <div class="wrap">
+    <b>Nicolás López</b>
+    <ul>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#metodo">Cómo trabajo</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="band hero inicio">
+  <div class="wrap">
+    <div>
+      <h1>Técnico de terreno que construye sus propias herramientas</h1>
+      <p class="lead">Mantengo puertas automáticas, portillones y sistemas de control de acceso. Para diagnosticarlos y automatizarlos desarrollo firmware, placas electrónicas y scripts.</p>
+      <div class="cta">
+        <a class="btn pri" href="#proyectos">Ver proyectos</a>
+        <a class="btn sec" href="#contacto">Contacto</a>
+      </div>
+    </div>
+    <figure>
+      <svg viewBox="0 0 540 400" role="img" aria-labelledby="ilu-t">
+        <title id="ilu-t">Portillón con fotocélula conectado a la placa de una alarma de voz</title>
+        <defs>
+          <linearGradient id="piso" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#25323c"/><stop offset="1" stop-color="#12181d"/></linearGradient>
+          <linearGradient id="vidrio" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bfe6ff" stop-opacity=".45"/><stop offset="1" stop-color="#8fb3cc" stop-opacity=".12"/></linearGradient>
+        </defs>
+        <polygon points="0,300 540,300 540,400 0,400" fill="url(#piso)"/>
+        <!-- sombras -->
+        <polygon points="60,300 150,300 190,318 100,318" fill="#0c1115" opacity=".7"/>
+        <polygon points="300,300 390,300 430,318 340,318" fill="#0c1115" opacity=".7"/>
+        <!-- gabinete izquierdo -->
+        <polygon points="60,110 80,96 150,96 130,110" fill="#d3dce2"/>
+        <rect x="60" y="110" width="70" height="190" fill="#9aabb7"/>
+        <polygon points="130,110 150,96 150,288 130,300" fill="#5b6a75"/>
+        <rect x="68" y="122" width="54" height="8" rx="2" fill="#2fb36f"/>
+        <!-- aletas de vidrio -->
+        <polygon points="150,150 222,140 222,252 150,264" fill="url(#vidrio)" stroke="#cfeeff" stroke-width="2"/>
+        <polygon points="300,150 238,140 238,252 300,264" fill="url(#vidrio)" stroke="#cfeeff" stroke-width="2"/>
+        <!-- gabinete derecho -->
+        <polygon points="300,110 320,96 390,96 370,110" fill="#d3dce2"/>
+        <rect x="300" y="110" width="70" height="190" fill="#9aabb7"/>
+        <polygon points="370,110 390,96 390,288 370,300" fill="#5b6a75"/>
+        <rect x="308" y="122" width="54" height="8" rx="2" fill="#2fb36f"/>
+        <!-- fotocélula -->
+        <rect x="126" y="196" width="10" height="16" rx="2" fill="#ff6b3d"/>
+        <rect x="296" y="196" width="10" height="16" rx="2" fill="#ff6b3d"/>
+        <line x1="136" y1="204" x2="296" y2="204" stroke="#ff6b3d" stroke-width="3" stroke-dasharray="8 6"/>
+        <text x="225" y="128" fill="#ffd2c2" font-size="19" text-anchor="middle" font-family="IBM Plex Sans,sans-serif">Haz de la fotocélula</text>
+        <line x1="230" y1="136" x2="230" y2="198" stroke="#ffd2c2" stroke-width="1.5"/>
+        <text x="215" y="348" fill="#eef2f4" font-size="21" text-anchor="middle" font-weight="600" font-family="IBM Plex Sans,sans-serif">Portillón</text>
+        <!-- cables -->
+        <path d="M372 200 C 420 200, 410 150, 452 148" fill="none" stroke="#8fb3cc" stroke-width="3"/>
+        <path d="M470 148 C 480 190, 470 215, 466 232" fill="none" stroke="#8fb3cc" stroke-width="3"/>
+        <!-- placa -->
+        <rect x="404" y="40" width="124" height="104" rx="8" fill="#1d5c49"/>
+        <rect x="404" y="40" width="124" height="6" rx="3" fill="#2a7a61"/>
+        <rect x="416" y="56" width="62" height="22" rx="3" fill="#2b6fdb"/>
+        <rect x="420" y="62" width="16" height="10" fill="#1c2a3a"/>
+        <rect x="416" y="88" width="34" height="34" rx="3" fill="#2d3a44"/>
+        <circle cx="433" cy="105" r="9" fill="#46535d"/>
+        <rect x="460" y="88" width="30" height="26" rx="3" fill="#3b82c4"/>
+        <rect x="496" y="56" width="22" height="58" rx="3" fill="#18222a"/>
+        <g fill="#35b278"><rect x="412" y="128" width="14" height="10"/><rect x="430" y="128" width="14" height="10"/><rect x="448" y="128" width="14" height="10"/><rect x="466" y="128" width="14" height="10"/><rect x="484" y="128" width="14" height="10"/><rect x="502" y="128" width="14" height="10"/></g>
+        <text x="466" y="28" fill="#eef2f4" font-size="20" text-anchor="middle" font-family="IBM Plex Sans,sans-serif">Placa de la alarma</text>
+        <!-- parlante -->
+        <circle cx="466" cy="252" r="20" fill="#2d3a44" stroke="#8fb3cc" stroke-width="3"/>
+        <circle cx="466" cy="252" r="7" fill="#8fb3cc"/>
+        <path d="M494 236 a24 24 0 0 1 0 32" fill="none" stroke="#ff6b3d" stroke-width="3"/>
+        <path d="M504 226 a38 38 0 0 1 0 52" fill="none" stroke="#ff6b3d" stroke-width="3" opacity=".6"/>
+        <text x="466" y="300" fill="#eef2f4" font-size="20" text-anchor="middle" font-family="IBM Plex Sans,sans-serif">Aviso de voz</text>
+      </svg>
+    </figure>
+  </div>
+</header>
+
+<section class="band areas inicio" aria-labelledby="areas-t">
+  <div class="wrap">
+    <h2 id="areas-t">Áreas de trabajo</h2>
+    <ul>
+      <li><b>Puertas automáticas y portillones</b><span>Instalación, mantención y diagnóstico de equipos de varias marcas.</span></li>
+      <li><b>Firmware embebido</b><span>Arduino y ESP32: sensores, relés, audio y comunicaciones.</span></li>
+      <li><b>Linux y redes</b><span>Raspberry Pi, servicios, punto de acceso, NAT y acceso remoto.</span></li>
+      <li><b>Protocolos</b><span>UART, RS-485, Modbus RTU y MQTT.</span></li>
+      <li><b>Automatización de procesos</b><span>Google Apps Script y planillas para el trabajo diario.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band inicio" id="proyectos" aria-labelledby="proy-t">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="proy-t">Proyectos</h2>
+      <p id="cuenta"></p>
+    </div>
+    <div id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    <p id="aviso" hidden>No se pudieron cargar los proyectos. Abre el sitio desde un servidor web (por ejemplo, GitHub Pages) y no como archivo local.</p>
+    <div id="lista"></div>
+  </div>
+</section>
+
+<section class="band metodo inicio" id="metodo" aria-labelledby="met-t">
+  <div class="wrap">
+    <h2 id="met-t">Cómo trabajo</h2>
+    <p>Desarrollo con asistencia de IA. La herramienta escribe buena parte del código; el criterio y las pruebas son míos.</p>
+    <div class="pasos">
+      <div><b>Defino el problema</b><span>Parto de una falla o una tarea real del terreno y de las condiciones del equipo.</span></div>
+      <div><b>Construyo con IA</b><span>Describo lo que necesito, reviso el código y corrijo los supuestos que no calzan con el hardware.</span></div>
+      <div><b>Pruebo y decido</b><span>Pruebo en banco y en terreno, tomo las decisiones de diseño y las dejo documentadas.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band detalle" id="detalle" hidden aria-live="polite"></section>
+
+<footer class="band" id="contacto">
+  <div class="wrap">
+    <div>
+      <h2>Contacto</h2>
+      <p>Chile</p>
+    </div>
+    <dl>
+      <dt>Correo</dt><dd><a href="mailto:nicolas.94lopez@gmail.com">nicolas.94lopez@gmail.com</a></dd>
+      <dt>LinkedIn</dt><dd>[POR COMPLETAR]</dd>
+      <dt>GitHub</dt><dd><a href="https://github.com/space094">github.com/space094</a></dd>
+    </dl>
+  </div>
+  <div class="wrap"><small>Sitio estático. Los proyectos se cargan desde data/proyectos.json.</small></div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
