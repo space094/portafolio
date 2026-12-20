@@ -77,12 +77,13 @@
         "Google Sheets",
         "Expresiones regulares"
       ],
-      "repo": "",
+      "repo": "https://github.com/space094/generador-ordenes-trabajo",
       "decisiones": [
         "Web app independiente en vez de formulario con disparador: menos piezas que mantener.",
         "Un archivo por orden en vez de una pestaña por orden, para que no crezca sin control.",
         "Horas guardadas como texto, para que la planilla no las convierta en fechas.",
-        "Diseño liviano a propósito: una versión anterior con demasiadas funciones se volvió inmanejable."
+        "Diseño liviano a propósito: una versión anterior con demasiadas funciones se volvió inmanejable.",
+        "Datos de locales desde una sola planilla maestra, con la hoja local como respaldo si no se puede abrir."
       ]
     },
     {
